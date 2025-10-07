@@ -1,0 +1,451 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "admin": "Admin",
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  },
+  "Header": {
+    "logo": "Kamdhenuseva",
+    "links": {
+      "about": "About Us",
+      "donate": "Donate",
+      "contact": "Contact Us"
+    },
+    "modeToggle": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "Footer": {
+    "logo": "Kamdhenuseva",
+    "description": "Kamdhenuseva is an initiative by Shri Devraha Baba Ashram dedicated to the welfare of cows. Your contributions help provide food, shelter, and medical care to support and protect these sacred beings.",
+    "sections": {
+      "company": {
+        "title": "Our Other Websites",
+        "links": {
+          "dayaHome": "DAYA Home",
+          "kamdhenuseva": "Kamdhenuseva"
+        }
+      },
+      "resources": {
+        "title": "Links",
+        "links": {
+          "aboutUs": "About Us",
+          "donate": "Donate",
+          "contactUs": "Contact Us"
+        }
+      },
+      "legal": {
+        "title": "Legal",
+        "links": {
+          "privacyPolicy": "Privacy Policy",
+          "termsOfService": "Terms of Service",
+          "cookiePolicy": "Cookie Policy"
+        }
+      }
+    },
+    "socials": {
+      "title": "Follow Us",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "discord": "Discord",
+      "x": "X",
+      "notion": "Notion"
+    },
+    "allRightsReserved": "All rights reserved.",
+    "designedAndDevelopedBy": "Designed and developed by",
+    "madeBy": {
+      "aryanGulati": "Aryan Gulati",
+      "neelanjanMukherji": "Neelanjan Mukherji"
+    }
+  },
+  "NotFoundPage": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist.",
+    "homeLink": "Return to Home",
+    "aboutLink": "Learn More About Us"
+  },
+  "HomePage": {
+    "heroSection": {
+      "carousel": {
+        "1": {
+          "image": "/assets/home/hero/image-1.jpg",
+          "altText": "Support Cow Welfare",
+          "heading": "My name is Gayatri Gaumata",
+          "paragraph": "I am a happy cow from Shri Devraha Baba Gaushala. I eagerly await you, my dear Guardian, to shower you with my love, divine blessings, and bring happiness and prosperity into your life!"
+        },
+        "2": {
+          "image": "/assets/home/hero/image-2.jpg",
+          "altText": "Save & Protect Cows",
+          "heading": "Open your heart to embrace the Divine",
+          "paragraph": "Help care for the cows of our Gaushala and provide them with everything they need for their well-being."
+        },
+        "3": {
+          "image": "/assets/home/hero/image-3.jpg",
+          "altText": "Discover Our Products",
+          "heading": "Try Panchagavya",
+          "paragraph": "A truly healing, 100% natural medicine and products straight from the sacred Gaumatas of Shri Devaraha Baba Ashram. "
+        },
+        "4": {
+          "image": "/assets/home/hero/image-4.jpg",
+          "altText": "Join Our Cause",
+          "heading": "Sacred Gaumata",
+          "paragraph": "Caring for the cow is the true path to the well-being of society and spiritual fulfillment."
+        }
+      }
+    },
+    "aboutAshram": {
+      "heading": "About Sri Devraha Baba Ashram",
+      "subtitle": "Brahm Rishi Shri Shri Dev Das Ji Maharaj",
+      "description": "Here, away from the noisy streets, in the gardens of Vrindavan, amazing games of Radha and Krishna take place at all times. Krishna's friends, the cows, find shelter and love in this blessed place.\n\nIn the ancient city of Vrindavan, on the banks of the sacred Yamuna River, there is an Ashram of the world-famous sage Sri Devraha Baba, one of the greatest siddha yogis of India in the parampara of Sri Ramanuja Acharya. People of all castes and classes came to him to pay obeisances from different parts of India and many countries of the world. It was attended by Indian Prime Minister Indira Gandhi and her son Rajiv, the first President of the USSR Mikhail Gorbachev, as well as other politicians, saints, yogis, priests, rich and poor—all came for the blessing of Sri Devraha Baba—the true spiritual incarnation of love.\n\nToday, the ashram is run by the successor of Sri Devraha Baba, Mahatma Sri Devadas Maharaj, following the instructions of the great sage."
+    },
+    "adoptACowCTA": {
+      "headlinePart1": "Make a difference today. ",
+      "headlinePart2": "Adopt a COW!",
+      "description": "Join us in our mission to provide a loving home and care for cows in Shri Devraha Baba Gaushala. Your guardianship can make a significant impact on their lives and help us provide them with proper nourishment and well-being.",
+      "buttonText": "Adopt Now"
+    },
+    "cowCarousel": {
+      "heading": "Meet Our Sacred Cows",
+      "description": "Each cow in our ashram holds a special place in our hearts. Get to know them!"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common queries below.",
+      "questions": {
+        "1": {
+          "question": "How to select a cow for adoption?",
+          "answer": "In our goshala, you can select a cow or a bull using filters or by searching for a specific name. But most importantly, choose with your heart— look through our cows, and the one that truly speaks to you will be the perfect match."
+        },
+        "2": {
+          "question": "How can I donate to the cows?",
+          "answer": "You can make a one-time donation to our goshala through the \"Donate\" section on our website or support a cow with regular contributions as a guardian. Donate from anywhere in the world using a payment method that suits you. If you encounter any issues, feel free to contact us on WhatsApp."
+        },
+        "3": {
+          "question": "Will the cow/bull get better treatment if I sponsor her/him?",
+          "answer": "All our cows and bulls receive the same high-quality food and care. However, if you become a guardian, your cow will be housed in a special paddock, reserved exclusively for sponsored cows: This area even has a shower and an automatic scratching brush for their comfort. Your cow will receive extra attention, and you can request updates anytime, which we’ll send promptly."
+        },
+        "4": {
+          "question": "How can I perform cow pooja online?",
+          "answer": "Yes! In addition to attending the puja in person, we can arrange a live online broadcast so you can participate remotely. Our pandits will perform all the necessary rituals on your behalf, while you align yourself with the ceremony from your home. The effect of an online puja is just as powerful as being there in person."
+        }
+      },
+      "moreFAQs": "View More FAQs"
+    }
+  },
+  "AboutPage": {
+    "breadcrumb": "About Us",
+    "heading": "Welcome to Shri Devraha Baba Ashram",
+    "subheading": "The Ashram of Shri Devraha Baba — a citadel of true Vedic traditions and a refuge for cows and bulls — invites you to take part in one of our main missions: Save Cow Seva, dedicated to protecting and preserving cows for the well-being and prosperity of society.",
+
+    "hinduTitle": "Cows in Hinduism",
+    "hinduDescription": "Hindu religion considers cows as goddesses, as it bestows us with life-saving milk. Even Lord Krishna is known as Govinda and Gopala—'Lord and Guardian of Cows.' As per Hinduism, the cow is symbolic of wealth and good fortune and is worshiped as Kamdhenu, the sacred cow, which is considered the source of all prosperity. Vedas link cows to well-being and prosperity in the household. Sri Devraha Baba once said, 'A Hindu can be recognized by the way he loves and worships cows.' Baba believed cows will one day save Bharat Varsh (India).",
+
+    "guardianTitle": "Become a Guardian of Gaumata",
+    "guardianDescription": "You can become the Guardian of one or more cows, visit them in the Ashram, or receive updates remotely. All funds you contribute towards your Gaumata go directly toward providing high-quality nutrition, medical care, and improving her overall well-being. All friends of our Gaushala cows always receive special blessings from Guruji Mahatma Sri Devdas Ji Maharaj. Choose the cow that touches your heart and begin this beautiful service.",
+
+    "nutritionTitle": "A Nourishing and Loving Environment",
+    "nutritionDescription": "In the Shri Devraha Baba Ashram goshala, mother cows receive full, balanced, and high-quality nutrition. We select eco-friendly feeds from trusted suppliers near Vrindavan to ensure their health and happiness. Our cows live in a spacious, clean, and peaceful goshala, they also can roam freely. They are truly happy, as they have the opportunity to express all their love to their calves—we never separate mothers from their babies.",
+
+    "cowImportanceTitle": "The Sacred Role of Cows in Humanity",
+    "cowImportanceDescription": "The cow is an amazing divine being carrying powerful vibrations of the Universe. She provides milk, ghee, butter, and medicinal products, playing an essential role in Ayurveda and human well-being. She is vital in building a harmonious and prosperous society and supporting spiritual growth.",
+
+    "preservationTitle": "Preserving Rare Cow Breeds",
+    "preservationDescription": "Previously, there were more than a hundred breeds of cows in India, but today only 32 remain. The Ashram of Shri Devraha Baba is dedicated to preserving and reproducing these rare breeds."
+  },
+  "CowsPage": {
+    "breadcrumb": "Donate",
+    "heading": "Meet Our Cows",
+    "description": "Each cow in our ashram holds a special place in our hearts. Get to know them!",
+    "search": { "placeholder": "Search cows..." },
+    "filter": {
+      "sick": "Sick?",
+      "aged": "Aged?",
+      "adopted": "Adopted?"
+    },
+    "sort": {
+      "name": "Sort by Name",
+      "age": "Sort by Age",
+      "adopted": "Sort by Adoption Status"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page",
+      "of": "of"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "adopted": "Adopted",
+    "available": "Available"
+  },
+  "DonateCowPage": {
+    "heading": "Support {name} with your donation",
+    "description": "Your generous donation will provide proper care and food for {name}.",
+    "cowDetails": "Cow Details",
+    "isSick": "Sick",
+    "gender": "Gender",
+    "isAged": "Aged",
+    "adoptionStatus": "Adopted",
+    "yes": "Yes",
+    "no": "No",
+    "adopted": "Yes",
+    "available": "This cow is available for adoption",
+    "donateNow": "Donate Now",
+    "enterAmount": "Enter amount",
+    "highlights": "Highlights",
+    "descriptionLabel": "Description",
+
+    "benefitsOfDonating": "Benefits of Donating",
+    "supportAnimalWelfare": "Supports animal welfare and protection.",
+    "taxDeduction": "May be tax-deductible (depending on region).",
+    "spiritualBlessings": "Brings blessings and positive karma.",
+
+    "benefitsForCow": "How This Helps the Cow",
+    "nutritiousFood": "Provides high-quality, nutritious food.",
+    "properMedicalCare": "Ensures regular veterinary care and treatment.",
+    "safeShelter": "Keeps the cow in a safe and loving environment.",
+
+    "disclaimer": "Disclaimer",
+    "disclaimerText": "We strive for accuracy, but details may change. Please verify with our support team.",
+
+    "customerCare": "Customer Care",
+    "contactUs": "For assistance, contact us at"
+  },
+  "ContactPage": {
+    "heading": "Contact Us",
+    "description": "Feel free to reach out to us for any inquiries or assistance.",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "whatsappUs": "WhatsApp Us",
+    "address": "Shri Devraha Baba Ashram, Vrindavan, Yamuna Tat, Post-Dangoli, (Tahshil-Mant), Mathura, Uttar Pradesh - 281202",
+
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to the most common questions about our platform and services.",
+
+      "questions": {
+        "1": {
+          "question": "How to select a cow for adoption?",
+          "answer": "In our goshala, you can select a cow or a bull using filters or by searching for a specific name. But most importantly, choose with your heart—look through our cows, and the one that truly speaks to you will be the perfect match."
+        },
+        "2": {
+          "question": "How can I donate to the cows?",
+          "answer": "You can make a one-time donation to our goshala through the **'Donate'** section on our website or support a cow with regular contributions as a guardian. Donate from anywhere in the world using a payment method that suits you. If you encounter any issues, feel free to contact us on WhatsApp."
+        },
+        "3": {
+          "question": "Will the cow/bull get better treatment if I sponsor her/him?",
+          "answer": "All our cows and bulls receive the same high-quality food and care. However, if you become a guardian, your cow will be housed in a special paddock, reserved exclusively for sponsored cows: This area even has a shower and an automatic scratching brush for their comfort. Your cow will receive extra attention, and you can request updates anytime, which we’ll send promptly."
+        },
+        "4": {
+          "question": "How can I perform cow pooja online?",
+          "answer": "Yes! In addition to attending the puja in person, we can arrange a live online broadcast so you can participate remotely. Our pandits will perform all the necessary rituals on your behalf, while you align yourself with the ceremony from your home. The effect of an online puja is just as powerful as being there in person."
+        },
+        "5": {
+          "question": "Can I visit the cows in person?",
+          "answer": "Of course! You’re always welcome to visit your cow at the Shri Devraha Baba Ashram in Vrindavan, India. Just contact us, and we’ll be happy to guide you to the goshala."
+        },
+        "6": {
+          "question": "Can I take a cow home?",
+          "answer": "We are highly responsible for our cows and bulls, and for their safety, we do not give them away to guardians. The ashram is their home, where they receive the best care. However, you are always welcome to visit your cow at the Ashram!"
+        },
+        "7": {
+          "question": "How many cows and bulls live in your gaushala?",
+          "answer": "Currently, our gaushala is home to around 1,000 cows and bulls. Each year, this number grows by approximately 200."
+        },
+        "8": {
+          "question": "What do you feed the cows? Is it organic?",
+          "answer": "We provide our cows with a high-quality, fully organic diet, including fresh green grass, hay, oats, bran, sugarcane, mustard cakes, and various legumes and grains."
+        },
+        "9": {
+          "question": "How is my donation used to care for the cows?",
+          "answer": "Your donation provides our cows with high-quality, nutritious food the whole year. It also helps improve goshala facilities and ensures proper medical care for the cows."
+        },
+        "10": {
+          "question": "What is the cost of sponsoring a cow or bull?",
+          "answer": "The cost of caring for one cow is approximately 5,000 INR per month, which is the amount our sponsors donate. You can choose how you'd like to make your contributions—monthly, every 3 or 6 months, yearly, or as a one-time lifetime donation."
+        },
+        "11": {
+          "question": "What is the maximum number of cows I can sponsor?",
+          "answer": "You can sponsor as many cows and bulls as you wish."
+        },
+        "12": {
+          "question": "How long does a sponsorship last?",
+          "answer": "It depends on your intention and financial ability. We, along with our cows, trust and hope that once you become a guardian, you will continue to care for your cow for the rest of her days on this earth."
+        },
+        "13": {
+          "question": "What happens if I can no longer continue sponsorship?",
+          "answer": "Unfortunately, this can happen. In such cases, your cow will be unassigned from your name and made available for another sponsor. Please consider this decision carefully, as sponsorship creates a subtle spiritual bond of mutual support between you and the cow."
+        },
+        "14": {
+          "question": "Do you provide updates about my sponsored cow?",
+          "answer": "Your cow is always in our sight, and we’ll gladly inform you if she gives birth, update you on her health, and send fresh photos or videos upon request."
+        },
+        "15": {
+          "question": "Can I make a one-time donation instead of monthly support?",
+          "answer": "Yes, any donation is greatly appreciated. In this case, your contribution supports the goshala as a whole, and we do not assign a specific cow to you."
+        },
+        "16": {
+          "question": "Do you accept international donations?",
+          "answer": "Yes, we do. If you experience any issues with payment on our website, please contact us on WhatsApp, and we’ll be happy to assist you."
+        },
+        "17": {
+          "question": "What benefits do I get if I sponsor a cow/bull?",
+          "answer": "Gaumata’s blessings are filled with endless love, mercy, and divine grace—offering spiritual relief in unimaginable ways. Sponsoring a cow brings divine blessings, purification, and prosperity as mentioned in Vedas and Puranas."
+        },
+        "18": {
+          "question": "How can I volunteer?",
+          "answer": "We offer a wide range of volunteer opportunities from hands-on work in the goshala to managing social media, designing merchandise, and spreading awareness about cow service. Reach out to us and let us know how you’d like to contribute!"
+        },
+        "19": {
+          "question": "Why are cows so special?",
+          "answer": "Gaumata is the abode of all gods and goddesses, the embodiment of divine love and motherhood. Everything a cow produces is sacred and can be used for the benefit of all."
+        },
+        "20": {
+          "question": "What is the connection between Gaumata and prosperity?",
+          "answer": "Gaumata embodies all gods and goddesses within her. By offering to her and caring for her, you receive divine blessings that bring prosperity to all aspects of your material and spiritual life."
+        },
+        "21": {
+          "question": "Are there any specific mantras or rituals for cow seva?",
+          "answer": "You can always request a cow puja at our ashram or join in person or online. Sponsors can meditate on their cows, offer prayers, and express gratitude to strengthen their spiritual connection."
+        },
+        "22": {
+          "question": "Whom is better to care for: a cow or a bull?",
+          "answer": "Both are equally divine. Bulls symbolize Dharma and inner strength, while cows embody unconditional love, abundance, and nurturing energy."
+        },
+        "23": {
+          "question": "What products do you make from Panchagavya?",
+          "answer": "We produce Gomutra, Takrarishta, ghee, and dhoop made from Gobar. We also use cow dung for Vedic rituals and cooking with gobar gas."
+        },
+        "24": {
+          "question": "How can I purchase Panchagavya products?",
+          "answer": "You can place an order through our online store, contact us on WhatsApp, or visit our ashram’s main office."
+        }
+      }
+    }
+  },
+  "Login": {
+    "title": "Login",
+    "description": "Select your login type and enter your credentials.",
+    "userLogin": "User Login",
+    "adminLogin": "Admin Login",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "forgotPassword": "Forgot Password?",
+    "loginAsUser": "Login as User",
+    "loginAsAdmin": "Login as Admin",
+    "newUser": "New User?",
+    "notAdmin": "Not an Admin?"
+  },
+  "SignUp": {
+    "title": "Sign Up",
+    "description": "Enter your details to create an account.",
+    "fullName": "Full Name",
+    "userName": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "isAdmin": "Is Admin?",
+    "signUpButton": "Sign Up",
+    "alreadyHaveAccount": "Already have an account?",
+    "logIn": "Log In",
+    "adminKey": "Admin Key"
+  },
+  "UserDashboardPage": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "user": "User",
+    "donationHistory": "Donation History",
+    "cows": "Cows",
+    "amount": "Amount",
+    "tier": "Tier",
+    "type": "Type",
+    "date": "Date",
+    "error": {
+      "loading": "Error loading data."
+    },
+    "noDonationHistory": "No donation history available.",
+    "noCowsAvailable": "No cows available."
+  },
+  "UserSettingsPage": {
+    "tabs": {
+      "profile": "Profile",
+      "security": "Security",
+      "account": "Account"
+    },
+    "profile": {
+      "heading": "User Profile",
+      "name": "Name",
+      "email": "Email"
+    },
+    "security": {
+      "heading": "Security Settings",
+      "updatePassword": "Update Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "passwordPlaceholder": "Enter new password",
+      "confirmPlaceholder": "Confirm new password",
+      "updateButton": "Update Password",
+      "twoFactor": "Two-Factor Authentication",
+      "status": "Status",
+      "passwordUpdated": "Password updated successfully.",
+      "passwordUpdateError": "Error updating password",
+      "twoFactorUpdated": "Two-Factor Authentication preferences updated.",
+      "twoFactorError": "Error toggling 2FA preferences"
+    },
+    "account": {
+      "heading": "Account Management",
+      "emailVerification": "Email Verification",
+      "emailVerified": "Your email is verified!",
+      "emailNotVerified": "Your email is not verified.",
+      "resendEmail": "Resend Verification Email",
+      "deleteAccount": "Delete Account",
+      "deleteWarning": "Warning: This action is irreversible.",
+      "deleteButton": "Delete Account",
+      "deleteConfirm": "Are you sure you want to delete your account? This action cannot be undone.",
+      "accountDeleted": "Account deleted successfully.",
+      "accountDeleteError": "Error deleting account",
+      "emailChecking": "Checking verification status..."
+    }
+  },
+  "AdminDashboardPage": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening",
+      "user": "Admin"
+    },
+    "profile": "Profile",
+    "user": "User",
+    "name": "Name",
+    "email": "Email",
+    "verified": "Verified",
+    "yes": "Yes",
+    "no": "No",
+    "dateOfBirth": "Date of Birth",
+    "noAdminData": "No admin data available.",
+
+    "donationHistory": "Donation History",
+    "loadingDonationHistory": "Loading donation history...",
+    "errorLoadingDonationHistory": "Error loading donation history.",
+    "amount": "Amount",
+    "tier": "Tier",
+    "type": "Type",
+    "date": "Date",
+    "noDonationHistory": "No donation history available.",
+
+    "cows": "Cows",
+    "loadingCows": "Loading cows...",
+    "errorLoadingCows": "Error loading cows.",
+    "noCowsAvailable": "No cows available."
+  }
+}

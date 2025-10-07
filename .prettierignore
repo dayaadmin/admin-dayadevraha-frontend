@@ -1,0 +1,16 @@
+# Ignore all image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# Ignore the assets directory
+public/assets
+
+# Ignore other unnecessary files
+node_modules
+dist
+build
+out
